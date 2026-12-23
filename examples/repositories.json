@@ -1,0 +1,18 @@
+{
+  "repositories": [
+    {
+      "id": "app",
+      "path": "app",
+      "baseBranch": "main",
+      "remote": null,
+      "worktreeRoot": "trees/app"
+    },
+    {
+      "id": "lib",
+      "path": "lib",
+      "baseBranch": "trunk",
+      "remote": null,
+      "worktreeRoot": "trees/lib"
+    }
+  ]
+}

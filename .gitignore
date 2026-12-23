@@ -1,0 +1,13 @@
+bin/
+obj/
+out/
+__pycache__/
+*.pyc
+.vs/
+.idea/
+.vscode/
+*.user
+*.log
+.env
+.local/
+mcp-git.local.json
